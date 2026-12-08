@@ -72,6 +72,13 @@ const profileLinks: LinkItem[] = [
 
 const experience: RowItem[] = [
   {
+    title: 'Intern SWE, Ocean (Conscious Agentic Labs)',
+    description:
+      'Software engineering intern on the Tech team at Ocean, an AI code validation platform for engineering teams in regulated financial environments.',
+    meta: '22 Dec 2026 - Present',
+    links: [{ label: 'Offer letter', href: '/assets/Proof%20of%20work/experience/ocean-intern-swe/2026-12-offer-letter.pdf' }],
+  },
+  {
     title: 'Full Stack Developer, Noun Asia',
     description:
       'Built full-stack product systems for the MacD project and three other B2B products, owning features from workflow design and implementation through production debugging and delivery.',
@@ -228,6 +235,17 @@ const skills: RowItem[] = [
 
 const certifications: RowItem[] = [
   {
+    title: 'Make AI Your Intelligent Assistant',
+    description: 'MDIS (Management Development & Consultancy), Singapore. Certificate of participation.',
+    meta: '16 Oct 2026',
+    links: [
+      {
+        label: 'View certificate',
+        href: '/assets/Proof%20of%20work/certifications/2026-10-mdis-make-ai-your-intelligent-assistant/certificate.pdf',
+      },
+    ],
+  },
+  {
     title: 'AWS Cloud Practitioner Essentials',
     description: 'AWS Training & Certification completion certificate.',
     meta: 'Completed 3 Dec 2025',
@@ -272,14 +290,47 @@ const talks: RowItem[] = [
     meta: 'Nov 2025',
   },
   {
-    title: 'Ideation to Prototype',
+    title: 'Idea to Prototype',
     description:
-      'Guest speaker for Singularity Hackathon, delivering a session on rapid prototyping to engineering students.',
+      'Guest speaker at K.C. College of Engineering and Management Studies and Research, delivering a session on rapid prototyping to engineering students.',
     meta: 'Jan 2026',
+    links: [
+      {
+        label: 'Appreciation letter',
+        href: '/assets/Proof%20of%20work/talks-and-mentoring/2026-01-idea-to-prototype/appreciation-letter.pdf',
+      },
+    ],
+  },
+  {
+    title: 'Innovation Pitch League, SIES Graduate School of Technology',
+    description:
+      'Served as a judge for the Innovation Pitch League (IPL) organized by IET On Campus SIESGST.',
+    meta: 'Oct 2026',
+    links: [
+      {
+        label: 'Appreciation letter',
+        href: '/assets/Proof%20of%20work/talks-and-mentoring/2026-10-sies-innovation-pitch-league-judge/appreciation-letter.pdf',
+      },
+    ],
   },
 ]
 
 const workTimeline: TimelineGroup[] = [
+  {
+    label: 'Dec 2026',
+    eyebrow: 'internship',
+    items: [
+      {
+        text: 'Joined Ocean (Conscious Agentic Labs) as an Intern SWE on the Tech team.',
+        links: [
+          {
+            label: 'Offer letter',
+            href: '/assets/Proof%20of%20work/experience/ocean-intern-swe/2026-12-offer-letter.pdf',
+          },
+        ],
+      },
+    ],
+  },
   {
     label: 'Nov 2026',
     eyebrow: 'left',
@@ -458,6 +509,64 @@ const workTimeline: TimelineGroup[] = [
 ]
 
 const proofTimeline: TimelineGroup[] = [
+  {
+    label: 'Dec 2026',
+    eyebrow: 'internship',
+    items: [
+      {
+        text: 'Joined Ocean (Conscious Agentic Labs) as an Intern SWE.',
+        links: [
+          {
+            label: 'Offer letter',
+            href: '/assets/Proof%20of%20work/experience/ocean-intern-swe/2026-12-offer-letter.pdf',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    label: 'Nov 2026',
+    eyebrow: 'peer mentoring',
+    items: [
+      {
+        text: 'Led the peer-mentoring session “Secure Secrets with AWS” for B.Tech CSE students at ITM Skills University.',
+        links: [
+          {
+            label: 'Peer mentorship certificate',
+            href: '/assets/Proof%20of%20work/talks-and-mentoring/2026-11-secure-secrets-aws-peer-mentoring/certificate.pdf',
+          },
+          {
+            label: 'Appreciation letter',
+            href: '/assets/Proof%20of%20work/talks-and-mentoring/2026-11-secure-secrets-aws-peer-mentoring/appreciation-letter.pdf',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    label: 'Oct 2026',
+    eyebrow: 'judging & certification',
+    items: [
+      {
+        text: 'Served as a judge at the Innovation Pitch League (IPL) organized by IET On Campus SIESGST.',
+        links: [
+          {
+            label: 'Appreciation letter',
+            href: '/assets/Proof%20of%20work/talks-and-mentoring/2026-10-sies-innovation-pitch-league-judge/appreciation-letter.pdf',
+          },
+        ],
+      },
+      {
+        text: 'Completed “Make AI Your Intelligent Assistant” at MDIS, Singapore.',
+        links: [
+          {
+            label: 'Certificate of participation',
+            href: '/assets/Proof%20of%20work/certifications/2026-10-mdis-make-ai-your-intelligent-assistant/certificate.pdf',
+          },
+        ],
+      },
+    ],
+  },
   {
     label: 'Aug 2026',
     eyebrow: 'mentoring',
